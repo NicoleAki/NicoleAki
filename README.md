@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Nicole Aki</h1>
-<p align="center"><sub>Data · Geospatial · Databases</sub></p>
+<p align="center"><sub>Data · Machine Learning · Databases</sub></p>
 
 <p align="center"><code>▸ system online — welcome_</code></p>
 
@@ -14,8 +14,8 @@
 Hi, I'm **Nicole** 👋 I work with data, from secondary research to analysis to databases and machine learning algorithms. I'm open to internships and interesting problems.
 
 - 🔭 Currently working on: An Intelligent Malnutrition Predictor
-- 🌱 Currently learning: AI 
-- 👯 Looking to collaborate on: Impactful AI, Automation, Climate Predictive Models
+- 🌱 Currently learning: Trustworthy AI 
+- 👯 Looking to collaborate on: AI in Health, Climate Prediction Models, NLP
 - 💬 Ask me about: Python, graph databases, GIS, field data collection
 - 📫 Reach me: nicoleakinyi03@gmail.com
 - ⚡ Fun fact: I like dancing, and apparently I can dance to any cultural music.
