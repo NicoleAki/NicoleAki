@@ -3,9 +3,14 @@
 </p>
 
 <p align="center">
+  <a href="https://nicoleaki.github.io"><img src="assets/btn/portfolio.svg" alt="Interactive portfolio" /></a>
+</p>
+
+<p align="center">
   <a href="#about"><img src="assets/btn/nav-about.svg" alt="About" /></a>
   <a href="#skills"><img src="assets/btn/nav-skills.svg" alt="Skills" /></a>
   <a href="#projects"><img src="assets/btn/nav-projects.svg" alt="Projects" /></a>
+  <a href="#internships"><img src="assets/btn/nav-internships.svg" alt="Internships" /></a>
   <a href="#contact"><img src="assets/btn/nav-contact.svg" alt="Contact" /></a>
 </p>
 
@@ -23,10 +28,13 @@
   <a href="https://github.com/NicoleAki?tab=repositories"><img src="assets/btn/repos.svg" alt="All repositories" /></a>
 </p>
 
+<a id="internships"></a>
+<p align="center"><img src="assets/internships.svg" alt="Internships: Uhai Lake Forum, Manzil Mystics, National Geographic, PRISM India" width="100%" /></p>
+
 <p align="center"><img src="assets/stats.svg" alt="GitHub stats" width="100%" /></p>
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NicoleAki&show_icons=true&hide_border=true&bg_color=0D1226&title_color=FF4FA3&text_color=B9BDD6&icon_color=FF4FA3" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoleAki&layout=compact&hide_border=true&bg_color=0D1226&title_color=FF4FA3&text_color=B9BDD6" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NicoleAki&show_icons=true&hide_border=true&bg_color=1F2B2D&title_color=12B2C1&text_color=A9CDD0&icon_color=12B2C1" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoleAki&layout=compact&hide_border=true&bg_color=1F2B2D&title_color=12B2C1&text_color=A9CDD0" />
 </p>
 
 <a id="contact"></a>
