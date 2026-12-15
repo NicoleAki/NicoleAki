@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://nicoleaki.github.io/NicoleAki/"><img src="assets/btn/portfolio.svg" alt="Interactive portfolio" /></a>
-</p>
-
-<p align="center">
   <a href="#about"><img src="assets/btn/nav-about.svg" alt="About" /></a>
   <a href="#skills"><img src="assets/btn/nav-skills.svg" alt="Skills" /></a>
   <a href="#projects"><img src="assets/btn/nav-projects.svg" alt="Projects" /></a>
