@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nicoleaki.github.io"><img src="assets/btn/portfolio.svg" alt="Interactive portfolio" /></a>
+  <a href="https://nicoleaki.github.io/NicoleAki/"><img src="assets/btn/portfolio.svg" alt="Interactive portfolio" /></a>
 </p>
 
 <p align="center">
