@@ -1,5 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=140&section=header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Nicole%20Aki&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20%C2%B7%20Geospatial%20%C2%B7%20Databases&descSize=20&descAlignY=60" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/NicoleAki">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C2185B&center=true&vCenter=true&multiline=false&width=640&lines=%E2%9C%A6+system+online+%E2%80%94+welcome_;Building+real-time+apps+%F0%9F%92%BB;Analysing+data+%26+maps+%F0%9F%97%BA%EF%B8%8F;Graphs%2C+documents+%26+SQL+%F0%9F%95%B8%EF%B8%8F;Open+to+internships+%F0%9F%92%97" alt="Typing animation" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NicoleAki&label=Profile+views&color=F4A6C0&style=for-the-badge" />
 </p>
 
 <h1 align="center">Nicole Aki</h1>
@@ -111,6 +121,18 @@ A data analytics project on why Indian states differ in how integrated they are 
   <a href="https://www.linkedin.com/in/nicole-otieno-382862242/"><img src="https://img.shields.io/badge/LinkedIn-8EC5FC?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
+<h3 align="center">✨ let's build something together ✨</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" width="100%" />
+  <a href="mailto:youremail"><img src="https://img.shields.io/badge/Email-F4A6C0?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/your-link"><img src="https://img.shields.io/badge/LinkedIn-8EC5FC?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/NicoleAki?tab=repositories"><img src="https://img.shields.io/badge/Repos-F7C6D9?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=5AA9E6&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by+%F0%9F%92%97;Star+a+repo+if+you+liked+something+%E2%AD%90" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=120&section=footer&animation=fadeIn" width="100%" />
 </p>
